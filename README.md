@@ -1,3 +1,7 @@
+# ---
+
+> OpenClaw AI Agent Skill
+
 ---
 name: visual-explainer
 description: Generate beautiful, self-contained HTML pages that visually explain systems, code changes, plans, and data. Use when the user asks for a diagram, architecture overview, diff review, plan review, project recap, comparison table, or any visual explanation of technical concepts. Also use proactively when you are about to render a complex ASCII table (4+ rows or 3+ columns) — present it as a styled HTML page instead.
@@ -472,3 +476,13 @@ Before delivering, apply this test: **Would a developer looking at this page imm
 7. Three-dot code block chrome
 
 If two or more of these are present, the page is slop. Regenerate with a different aesthetic direction — Editorial, Blueprint, Paper/ink, or a specific IDE theme. These constrained aesthetics are harder to mess up because they have specific visual requirements that prevent defaulting to generic patterns.
+
+## Installation
+
+```bash
+cp -r visual-explainer/ ~/.openclaw/workspace/skills/visual-explainer/
+```
+
+## License
+
+MIT © [Sentra Technology](https://github.com/Icattj)
